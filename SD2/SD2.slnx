@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../SD2.Setup/SD2.Setup.vdproj" Type="Installer" />
+  <Project Path="SD2.vcxproj" Id="f88b54bd-037f-4f83-8b05-32dc24785a8e" />
+</Solution>
